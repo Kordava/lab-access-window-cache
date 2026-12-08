@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lab-access-window-cache"
+description = "Lab Access Window Cache"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+lab-access-window-cache = "lab_access_window_cache:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["lab_access_window_cache"]

@@ -1,0 +1,22 @@
+[
+  {
+    "allowed": true,
+    "expires": "2026-03-01T18:00:00Z",
+    "cache": "refresh"
+  },
+  {
+    "allowed": true,
+    "expires": "2026-03-01T18:00:00Z",
+    "cache": "hit"
+  },
+  {
+    "allowed": false,
+    "expires": "2026-03-02T09:00:00Z",
+    "cache": "refresh"
+  },
+  {
+    "allowed": true,
+    "expires": "2026-03-02T12:00:00Z",
+    "cache": "refresh"
+  }
+]
